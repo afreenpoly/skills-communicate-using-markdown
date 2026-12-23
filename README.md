@@ -13,6 +13,21 @@ _Organize ideas and collaborate using Markdown, a lightweight language for text 
 
 </header>
 
+## Revisit the exercise
+
+Completed GitHub Skills exercise on Markdown headings, images, code blocks and task lists. Open [index.md](index.md) on GitHub, then switch to its source view to compare the markup with the rendered page. To practice locally, clone the files and open `index.md` in a Markdown preview.
+
+```sh
+git clone https://github.com/afreenpoly/skills-communicate-using-markdown.git
+cd skills-communicate-using-markdown
+```
+
+Try changing a heading level, adding a fenced code block and checking a task. No build tools are needed.
+
+[Course steps](.github/steps) · [GitHub Actions workflows](.github/workflows)
+
+The course is already complete. The original completion notes follow.
+
 <!--
   <<< Author notes: Finish >>>
   Review what we learned, ask for feedback, provide next steps.
